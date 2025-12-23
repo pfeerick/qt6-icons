@@ -1,0 +1,9 @@
+[project]
+name = "qt6-icons"
+version = "0.1.0"
+description = "Show standard QT icons for PyQt6 applications"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pyqt6>=6.10.1",
+]
